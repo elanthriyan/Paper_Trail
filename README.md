@@ -37,3 +37,5 @@ flag{ HMAC-SHA256(seed, <challenge-specific label>)[:32] }
 
 The label differs per challenge (given in each challenge's README).
 Submit each resulting `flag{...}` to the leaderboard separately.
+
+## All the Best
